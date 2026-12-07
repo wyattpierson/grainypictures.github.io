@@ -21,3 +21,30 @@
 #features>.people-card .people-links h3{font-size:38px}
 .reel-copy .text-link{display:block;margin-top:12px}
 @media(max-width:650px){#features{grid-template-columns:1fr;gap:20px}#features>.feature-grid,#features>.reel-feature,#features>.people-card{grid-column:1}#features>.people-card{padding:26px}}
+.podcast-callout{margin:22px 0 0;padding:18px 20px;border:1px solid var(--ink);background:rgba(242,239,229,.55);font-size:14px}
+.podcast-callout p{margin:0 0 12px}
+.podcast-callout a{display:inline-block;margin:0 18px 0 0;font-weight:bold;font-size:13px}
+.book-prose h2{max-width:540px;font-size:36px;line-height:1.08;letter-spacing:-.04em}
+.purchase-links{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 30px}
+.purchase-links .button{margin:0}
+.bio-editorial>figure>img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:70% center}
+.bio-editorial>aside>figure>img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%}
+.bio-gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:12px 0 28px}
+.bio-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.bio-gallery figcaption{font-size:9px}
+.bio-editorial>aside .bio-gallery{grid-template-columns:1fr}
+.faq-list{max-width:920px;margin:auto;padding:50px 56px 80px}
+.faq-list section{padding:24px 0;border-top:1px solid var(--line)}
+.faq-list h2{font-size:28px;line-height:1.16;letter-spacing:-.03em}
+.faq-list p{max-width:800px}
+.faq-list ul{padding-left:24px}
+@media(max-width:650px){.bio-gallery{grid-template-columns:1fr}.faq-list{padding:35px 20px 55px}.book-prose h2{font-size:32px}.podcast-callout a{display:block;margin:8px 0}}
+#features>.people-card{background:#e2ddcd}
+#features>.people-card .people-links h3{display:flex;align-items:baseline;justify-content:space-between;gap:16px;white-space:nowrap}
+#features>.people-card .people-links h3 span{float:none;flex:0 0 auto}
+#features>.reel-feature{grid-template-columns:1fr}
+.podcast-callout a{display:block;width:max-content;max-width:100%;white-space:nowrap;margin:8px 0 0}
+.person-name{white-space:nowrap;font-size:clamp(48px,7.2vw,100px)}
+@media(max-width:650px){.person-name{font-size:clamp(42px,12vw,64px)}#features>.people-card .people-links h3{font-size:clamp(28px,8vw,36px)}}
+#features>.people-card{background:var(--paper)}
+@media(max-width:1000px) and (min-width:651px){#features>.people-card .people-links h3{font-size:28px}}
