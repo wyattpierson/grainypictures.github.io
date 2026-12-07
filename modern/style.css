@@ -10,3 +10,14 @@
 .reel-photo{display:block}.reel-photo img{width:100%;height:auto}
 .reel-copy{padding:36px}.reel-copy h2{font-size:48px}.reel-copy p{max-width:440px}
 @media(max-width:650px){header{display:flex}.project-nav{justify-content:flex-start;padding:10px 20px;gap:0 18px;font-size:11px;letter-spacing:.7px}.project-nav a+a::before{content:none}.reel-feature{grid-template-columns:1fr}.reel-copy{padding:26px}.reel-copy h2{font-size:39px}}
+/* The homepage closes with two balanced columns: Fiji and the Piersons. */
+#features{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+#features>.feature-grid{grid-column:1/-1}
+#features>.reel-feature{grid-column:1;margin:0}
+#features>.people-card{grid-column:2;align-self:stretch;padding:36px;background:var(--yellow);display:flex;align-items:center}
+#features>.people-card .people-links{width:100%}
+#features>.people-card .people-links a:first-child{border-top:0}
+#features>.people-card .people-links a{padding:20px 0}
+#features>.people-card .people-links h3{font-size:38px}
+.reel-copy .text-link{display:block;margin-top:12px}
+@media(max-width:650px){#features{grid-template-columns:1fr;gap:20px}#features>.feature-grid,#features>.reel-feature,#features>.people-card{grid-column:1}#features>.people-card{padding:26px}}
